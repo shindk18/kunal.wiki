@@ -2,6 +2,7 @@
  1. Aync Pipes in Angular?
 
     **Description:**
+
        1. The async pipe subscribes to an Observable or Promise and returns the latest value it has emitted. 
        2. When a new value is emitted, the async pipe marks the component to be checked for changes. 
        3. When the component gets destroyed, the async pipe unsubscribes automatically to avoid potential memory leaks. 
@@ -9,6 +10,7 @@
           the new one.
 
     **Advantages**
+
        1. For observables, it automatically calls subscribe and unsubscribe.
        2. Async Pipe makes the rendering of data from observable and promise easier.
        3. For promises, it automatically calls the then method.
@@ -18,15 +20,18 @@
  2. App_Initializer?
 
      **Description:**
+
         1. The provided functions are injected at application startup and executed during app initialization. 
         2. If any of these functions return a Promise or an Observable, initialization does not complete until the Promise is resolved or the 
            Observable is completed.
 
      **Usage:**
+
         1. You can, for example, create a factory function that loads language data or an external configuration, and provide that function to the 
            APP_INITIALIZER token. The function is executed during the application bootstrap process, and the needed data is available on startup.
 
      **Example:**
+
            Create app-init.service.ts under the folder src/app.
 
 import { Injectable }  from '@angular/core';
@@ -148,9 +153,11 @@ The Observables are not yet supported in APP_INITIALIZER
         1. Eager Loading:
 
            **Description:**
+
               Feature modules under Eager Loading would be loaded before the application starts. This is the default module-loading strategy.
 
            **Usage:**
+
              Case 1: Small size applications. In this case, it’s not expensive to load all modules before the application starts, and the application 
                     will be faster and more responsive to process requests.
 
@@ -163,8 +170,10 @@ The Observables are not yet supported in APP_INITIALIZER
         2. Pre-Loading:
 
            **Description:**
+
              Feature Modules under Pre-Loading would be loaded automatically after the application starts.
           
            ** Usage:**
+
            
 
