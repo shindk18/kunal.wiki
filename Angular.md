@@ -143,4 +143,20 @@ The Observables are not yet supported in APP_INITIALIZER
     1. Eager Loading:
         **Description:**
          Feature modules under Eager Loading would be loaded before the application starts. This is the default module-loading strategy.
+       **Usage:**
+         Case 1: Small size applications. In this case, it’s not expensive to load all modules before the application starts, and the application will 
+                be faster and more responsive to process requests.
+
+         Case 2: Core modules and feature modules that are required to start the application. These modules could contain components of the initial 
+                 page, interceptors (for authentication, authorization, and error handling, etc.), error response components, top-level routing, and 
+                 localization, etc.
+
+                 We just have to eagerly load these modules to make the application function properly despite the application size.
+
+    2. Pre-Loading:
+         **Description:**
+           Feature Modules under Pre-Loading would be loaded automatically after the application starts.
+          
+        ** Usage:**
+           
 
