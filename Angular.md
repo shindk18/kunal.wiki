@@ -1,5 +1,6 @@
 
  1. Aync Pipes in Angular?
+
     **Description:**
        1. The async pipe subscribes to an Observable or Promise and returns the latest value it has emitted. 
        2. When a new value is emitted, the async pipe marks the component to be checked for changes. 
