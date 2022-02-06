@@ -1,5 +1,5 @@
 
- 1. Aync Pipes in Angular?
+** 1. Aync Pipes in Angular?**
 
     **Description:**
 
@@ -17,7 +17,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
- 2. App_Initializer?
+** 2. App_Initializer?**
 
      **Description:**
 
@@ -144,7 +144,7 @@ The Observables are not yet supported in APP_INITIALIZER
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
- 3. Types of loading in Angular?
+ **3. Types of loading in Angular?**
 
      1. Eager Loading
      2. Lazy Loading
